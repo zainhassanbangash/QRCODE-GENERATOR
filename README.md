@@ -1,0 +1,2 @@
+# QRCODE-GENERATOR
+This is a lightweight and user-friendly qr code generator project that can generate interactive qrcodes for your urls or links which can also be scanned and you willbe redirected to that particular page.
